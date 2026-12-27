@@ -1,0 +1,792 @@
+# Indonesian translations for Arwi Panel.
+# Copyright (C) 2026 Siti Arwiyah, S.Kom
+# This file is distributed under the same license as the Arwi Panel package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Arwi Panel 3\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-27 16:33+0700\n"
+"PO-Revision-Date: 2026-12-27 16:34+0700\n"
+"Last-Translator: Siti Arwiyah, S.Kom\n"
+"Language-Team: Indonesian\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: prefs.js:239
+msgid "Liquid Glass"
+msgstr "Liquid Glass"
+
+#: prefs.js:244
+msgid "Liquid Glass Theme (macOS Tahoe & Golden Gate)"
+msgstr "Tema Liquid Glass (macOS Tahoe & Golden Gate)"
+
+#: prefs.js:245
+msgid ""
+"Customize the visual style of the top bar, dropdown menus, and Control "
+"Center live."
+msgstr ""
+"Atur gaya visual top bar, menu dropdown, dan Control Center secara langsung."
+
+#: prefs.js:248
+msgid "Appearance Preset"
+msgstr "Preset Tampilan"
+
+#: prefs.js:249
+msgid "Adaptive automatically follows GNOME dark/light mode"
+msgstr "Adaptive otomatis mengikuti mode gelap/terang GNOME"
+
+#: prefs.js:250
+msgid "Adaptive (Tahoe Dark / Golden Gate Light)"
+msgstr "Adaptive (Tahoe Dark / Golden Gate Light)"
+
+#: prefs.js:251
+msgid "macOS Tahoe / 27 Dark Liquid Glass"
+msgstr "macOS Tahoe / 27 Dark Liquid Glass"
+
+#: prefs.js:252
+msgid "macOS Golden Gate Light Glass"
+msgstr "macOS Golden Gate Light Glass"
+
+#: prefs.js:253
+msgid "Full Transparent (Blends with Wallpaper)"
+msgstr "Full Transparent (Menyatu Wallpaper)"
+
+#: prefs.js:254
+msgid "Frosted Glass (Soft Blur)"
+msgstr "Frosted Glass (Buram Lembut)"
+
+#: prefs.js:255
+msgid "Custom Tint Color"
+msgstr "Custom Tint Color"
+
+#: prefs.js:259
+msgid "Enable Liquid Glass Styling on Top Panel"
+msgstr "Aktifkan Gaya Liquid Glass di Top Panel"
+
+#: prefs.js:260
+msgid "Controls transparency, sizing, and capsule effects for panel buttons"
+msgstr "Mengatur transparansi, ukuran, dan efek kapsul tombol panel"
+
+#: prefs.js:263
+msgid "Enable Liquid Glass Styling on Menus & Calendar"
+msgstr "Aktifkan Gaya Liquid Glass di Menu & Kalender"
+
+#: prefs.js:264
+msgid "Applies a clean transparent glass effect to dropdown menus"
+msgstr "Menerapkan efek kaca transparan bersih pada dropdown menu"
+
+#: prefs.js:267
+msgid "Enable Control Center Liquid Glass"
+msgstr "Aktifkan Control Center Liquid Glass"
+
+#: prefs.js:268
+msgid ""
+"Transforms Quick Settings into macOS Tahoe/Golden Gate glass capsule tiles"
+msgstr ""
+"Mengubah Quick Settings menjadi tile kapsul kaca ala macOS Tahoe/Golden Gate"
+
+#: prefs.js:271
+msgid "Dynamic Panel Opacity when Maximized"
+msgstr "Dynamic Panel Opacity saat Maximized"
+
+#: prefs.js:272
+msgid ""
+"Automatically increases panel background visibility when a window is "
+"maximized"
+msgstr ""
+"Otomatis sedikit memperjelas latar panel saat ada jendela layar penuh"
+
+#: prefs.js:276
+msgid "Glass Effect & Color Tuning"
+msgstr "Penyesuaian Efek Kaca & Warna"
+
+#: prefs.js:279
+msgid "Top Panel Background Opacity"
+msgstr "Opasitas Latar Top Panel"
+
+#: prefs.js:280
+msgid "0% for full transparency blending with the wallpaper"
+msgstr "0% untuk transparan penuh menyatu dengan wallpaper"
+
+#: prefs.js:283
+msgid "Popup & Control Center Glass Opacity"
+msgstr "Opasitas Kaca Popup & Control Center"
+
+#: prefs.js:284
+msgid "Adjusts the translucency of dropdown menus and Quick Settings"
+msgstr "Mengatur tingkat ketembusan menu dropdown dan Quick Settings"
+
+#: prefs.js:287
+msgid "Top Panel Backdrop Blur (Experimental)"
+msgstr "Efek Backdrop Blur di Top Panel (Eksperimental)"
+
+#: prefs.js:288
+msgid ""
+"Enables Shell.BlurEffect behind the top bar (disable if GPU load feels heavy)"
+msgstr ""
+"Mengaktifkan Shell.BlurEffect di belakang top bar (matikan jika GPU terasa "
+"berat)"
+
+#: prefs.js:291
+msgid "Backdrop Blur Radius"
+msgstr "Radius Backdrop Blur"
+
+#: prefs.js:292
+msgid "Glass blur intensity when Backdrop Blur is enabled"
+msgstr "Intensitas buram kaca saat Backdrop Blur aktif"
+
+#: prefs.js:294
+msgid "Accent Color"
+msgstr "Warna Aksen"
+
+#: prefs.js:295
+msgid "Used for active Control Center tiles & menu item highlights"
+msgstr "Digunakan untuk tile aktif Control Center & sorotan item menu"
+
+#: prefs.js:296
+msgid "macOS Liquid Blue"
+msgstr "macOS Liquid Blue"
+
+#: prefs.js:297
+msgid "Follow GNOME System Accent Color"
+msgstr "Ikuti Warna Aksen Sistem GNOME"
+
+#: prefs.js:298
+msgid "Custom Color"
+msgstr "Warna Kustom"
+
+#: prefs.js:302
+msgid "Custom Accent Color"
+msgstr "Warna Aksen Kustom"
+
+#: prefs.js:302
+msgid "Applies when Accent Color is set to Custom Color"
+msgstr "Berlaku saat Warna Aksen disetel ke Warna Kustom"
+
+#: prefs.js:305
+msgid "Base Glass Color (Custom Tint)"
+msgstr "Warna Dasar Kaca (Custom Tint)"
+
+#: prefs.js:305
+msgid "Applies when Appearance Preset is set to Custom Tint"
+msgstr "Berlaku saat Preset Tampilan disetel ke Custom Tint"
+
+#: prefs.js:310
+msgid "Overview & App Grid Background"
+msgstr "Latar Overview & Menu Aplikasi"
+
+#: prefs.js:311
+msgid ""
+"Replace the gray background when pressing Super or opening the app grid with "
+"a subtly blurred active wallpaper."
+msgstr ""
+"Ganti latar abu-abu saat menekan tombol Super atau membuka daftar aplikasi "
+"dengan wallpaper aktif yang sedikit blur."
+
+#: prefs.js:315
+msgid "Blurred Wallpaper in Overview & App Grid"
+msgstr "Wallpaper Blur di Overview & Menu Aplikasi"
+
+#: prefs.js:316
+msgid ""
+"Follows the system wallpaper (including light/dark mode & wallpaper changes)"
+msgstr ""
+"Mengikuti wallpaper sistem bawaan (termasuk mode terang/gelap & perubahan "
+"wallpaper)"
+
+#: prefs.js:319
+msgid "Overview Wallpaper Blur Level"
+msgstr "Tingkat Blur Wallpaper Overview"
+
+#: prefs.js:320
+msgid "0 px for sharp without blur; 18–30 px for a smooth subtle blur"
+msgstr "0 px untuk tajam tanpa blur; 18–30 px untuk efek sedikit blur yang halus"
+
+#: prefs.js:323
+msgid "Overview Wallpaper Brightness"
+msgstr "Kecerahan Wallpaper Overview"
+
+#: prefs.js:324
+msgid "Slightly dimmed (65–80%) keeps app icons & text easy to read"
+msgstr "Sedikit redup (65–80%) membantu ikon aplikasi & teks tetap jelas dibaca"
+
+#: prefs.js:328
+msgid "Recovery"
+msgstr "Pemulihan"
+
+#: prefs.js:331
+msgid "Reset All Arwi Panel Settings"
+msgstr "Reset Semua Pengaturan Arwi Panel"
+
+#: prefs.js:332
+msgid "Restore all configuration options to their stable default values"
+msgstr "Kembalikan seluruh konfigurasi ke nilai bawaan yang stabil"
+
+#: prefs.js:336
+msgid "Reset Defaults"
+msgstr "Reset Default"
+
+#: prefs.js:355
+msgid "Panel & Size"
+msgstr "Panel & Ukuran"
+
+#: prefs.js:360
+msgid "Top Panel Size & Shape"
+msgstr "Ukuran & Bentuk Top Panel"
+
+#: prefs.js:361
+msgid ""
+"Adjust height, shape (Full-Width, Floating, Islands), and text/icon "
+"proportions."
+msgstr ""
+"Sesuaikan tinggi, bentuk (Full-Width, Floating, Islands), dan proporsi teks/"
+"ikon."
+
+#: prefs.js:364
+msgid "Top Panel Shape"
+msgstr "Bentuk Top Panel"
+
+#: prefs.js:365
+msgid ""
+"Full-Width is closest to native macOS; Floating & Islands use floating "
+"capsule styling"
+msgstr ""
+"Full-Width paling mirip macOS asli; Floating & Islands bergaya kapsul "
+"melayang"
+
+#: prefs.js:366
+msgid "Full-Width (Native macOS)"
+msgstr "Full-Width (macOS Asli)"
+
+#: prefs.js:367
+msgid "Floating Glass Bar"
+msgstr "Floating Glass Bar"
+
+#: prefs.js:368
+msgid "Floating Glass Islands (Left / Center / Right)"
+msgstr "Floating Glass Islands (Kiri / Tengah / Kanan)"
+
+#: prefs.js:372
+msgid "Top Panel Height"
+msgstr "Tinggi Top Panel"
+
+#: prefs.js:372
+msgid "Slim macOS default is around 28–32 px"
+msgstr "Default macOS ramping sekitar 28–32 px"
+
+#: prefs.js:375
+msgid "Panel Font Size"
+msgstr "Ukuran Font Panel"
+
+#: prefs.js:375
+msgid "0 = use system theme default size"
+msgstr "0 = gunakan ukuran default tema sistem"
+
+#: prefs.js:378
+msgid "Panel Icon Size"
+msgstr "Ukuran Ikon Panel"
+
+#: prefs.js:378
+msgid "Size of symbolic icons in the top bar"
+msgstr "Ukuran ikon simbolik di top bar"
+
+#: prefs.js:381
+msgid "Panel Button Horizontal Padding"
+msgstr "Padding Horizontal Tombol Panel"
+
+#: prefs.js:381
+msgid "Left-right spacing between menu buttons & indicators"
+msgstr "Jarak kanan-kiri antar tombol menu & indikator"
+
+#: prefs.js:386
+msgid "Panel Dropdown Menu Size"
+msgstr "Ukuran List Menu Panel (Dropdown)"
+
+#: prefs.js:387
+msgid ""
+"Shrink or adjust the menu list size when clicking the System Logo, File/"
+"Edit, or other panel icons."
+msgstr ""
+"Kecilkan atau sesuaikan ukuran daftar menu saat mengklik Logo Sistem, File/"
+"Edit, atau ikon panel lainnya."
+
+#: prefs.js:391
+msgid "Menu List Font Size"
+msgstr "Ukuran Font List Menu"
+
+#: prefs.js:391
+msgid "Compact default is 12 px; lower down to 9 px if it feels too large"
+msgstr "Default ringkas 12 px; kecilkan hingga 9 px bila terasa terlalu besar"
+
+#: prefs.js:394
+msgid "Item Vertical Padding / Height"
+msgstr "Tinggi / Padding Vertikal Item"
+
+#: prefs.js:394
+msgid "Adjusts top-bottom spacing of each menu row (1–14 px)"
+msgstr "Mengatur jarak atas-bawah tiap baris menu (1–14 px)"
+
+#: prefs.js:397
+msgid "Item Horizontal Padding"
+msgstr "Padding Horizontal Item"
+
+#: prefs.js:397
+msgid "Adjusts left-right spacing inside each menu row (4–20 px)"
+msgstr "Mengatur jarak kanan-kiri isi tiap baris menu (4–20 px)"
+
+#: prefs.js:400
+msgid "Dropdown Menu Container Padding"
+msgstr "Padding Wadah Menu Dropdown"
+
+#: prefs.js:400
+msgid "Adjusts inner edge spacing of the menu box (2–12 px)"
+msgstr "Mengatur jarak tepi dalam kotak menu (2–12 px)"
+
+#: prefs.js:405
+msgid "Calendar & Notifications Size"
+msgstr "Ukuran Kalender & Notifikasi"
+
+#: prefs.js:406
+msgid ""
+"Shrink or adjust the scale of the date, calendar, weather, and notification "
+"popup when clicking the clock."
+msgstr ""
+"Kecilkan atau sesuaikan skala popup tanggal, kalender, cuaca, dan daftar "
+"notifikasi saat jam diklik."
+
+#: prefs.js:410
+msgid "Calendar & Notifications Scale"
+msgstr "Skala Kalender & Notifikasi"
+
+#: prefs.js:411
+msgid ""
+"Compact default is 75%; slide left (down to 60%) for smaller or 100% for "
+"GNOME standard"
+msgstr ""
+"Default ringkas 75%; geser ke kiri (hingga 60%) untuk tampilan lebih kecil "
+"atau 100% untuk standar GNOME"
+
+#: prefs.js:417
+msgid "Floating / Islands Settings"
+msgstr "Pengaturan Floating / Islands"
+
+#: prefs.js:418
+msgid "Only applies when Top Panel Shape is set to Floating or Islands."
+msgstr "Hanya berlaku saat Bentuk Top Panel disetel ke Floating atau Islands."
+
+#: prefs.js:422
+msgid "Top Margin"
+msgstr "Margin Atas"
+
+#: prefs.js:422
+msgid "Distance of the panel from the top edge of the screen"
+msgstr "Jarak panel dari tepi atas layar"
+
+#: prefs.js:425
+msgid "Left & Right Margin"
+msgstr "Margin Kiri & Kanan"
+
+#: prefs.js:425
+msgid "Distance of the panel from the side edges of the screen"
+msgstr "Jarak panel dari tepi samping layar"
+
+#: prefs.js:428
+msgid "Corner Radius (Border Radius)"
+msgstr "Sudut Membulat (Border Radius)"
+
+#: prefs.js:428
+msgid "Corner curvature of the floating panel"
+msgstr "Kelengkungan sudut panel melayang"
+
+#: prefs.js:437
+msgid "macOS Layout"
+msgstr "Layout macOS"
+
+#: prefs.js:442
+msgid "Left Panel Side (Kiwi Replacement)"
+msgstr "Sisi Kiri Panel (Pengganti Kiwi)"
+
+#: prefs.js:443
+msgid ""
+"Replace the Activities button with a macOS-style system logo menu in the top-"
+"left corner."
+msgstr ""
+"Gantikan tombol Activities dengan menu logo sistem ala macOS di sudut kiri "
+"atas."
+
+#: prefs.js:447
+msgid "Hide Activities Button"
+msgstr "Sembunyikan Tombol Activities"
+
+#: prefs.js:448
+msgid "Removes the default GNOME Activities pill indicator"
+msgstr "Menghilangkan indikator pill Activities bawaan GNOME"
+
+#: prefs.js:451
+msgid "Show System Logo Menu on Left"
+msgstr "Tampilkan Menu Logo Sistem di Kiri"
+
+#: prefs.js:452
+msgid ""
+"Contains About This System, Settings, Arwi Preferences, Sleep, Restart, Shut "
+"Down"
+msgstr ""
+"Berisi About This System, Settings, Arwi Preferences, Sleep, Restart, Shut "
+"Down"
+
+#: prefs.js:454
+msgid "System Logo Icon Style"
+msgstr "Gaya Ikon Logo Sistem"
+
+#: prefs.js:455
+msgid "Choose the symbol shown in the top-left corner"
+msgstr "Pilih simbol yang tampil di pojok kiri atas"
+
+#: prefs.js:456
+msgid "Apple / macOS Logo (Arwi Default)"
+msgstr "Logo Apple / macOS (Bawaan Arwi)"
+
+#: prefs.js:457
+msgid "Linux Distro Logo"
+msgstr "Logo Distro Linux"
+
+#: prefs.js:458
+msgid "GNOME Start Icon"
+msgstr "Ikon Start GNOME"
+
+#: prefs.js:459
+msgid "Custom Icon (SVG/PNG Path)"
+msgstr "Ikon Kustom (Path SVG/PNG)"
+
+#: prefs.js:463
+msgid "Custom Icon File Path (optional)"
+msgstr "Path File Ikon Kustom (opsional)"
+
+#: prefs.js:468
+msgid "Clock, Calendar & Notifications (Frippery Move Clock Replacement)"
+msgstr "Jam, Kalender & Notifikasi (Pengganti Frippery Move Clock)"
+
+#: prefs.js:471
+msgid "Clock & Date Position"
+msgstr "Posisi Jam & Tanggal"
+
+#: prefs.js:472
+msgid "macOS places the clock at the far right of the panel"
+msgstr "macOS menempatkan jam di ujung paling kanan panel"
+
+#: prefs.js:473
+msgid "Right (macOS-style)"
+msgstr "Kanan (ala macOS)"
+
+#: prefs.js:474
+msgid "Center (GNOME Default)"
+msgstr "Tengah (Default GNOME)"
+
+#: prefs.js:475
+msgid "Left"
+msgstr "Kiri"
+
+#: prefs.js:478
+msgid "Notification List Position"
+msgstr "Posisi Daftar Notifikasi"
+
+#: prefs.js:479
+msgid ""
+"Choose where the notification panel appears relative to the calendar when "
+"clicking the clock"
+msgstr "Atur letak panel notifikasi terhadap kalender saat jam diklik"
+
+#: prefs.js:480
+msgid "Below Calendar (Vertical)"
+msgstr "Di Bawah Kalender (Vertikal)"
+
+#: prefs.js:481
+msgid "Above Calendar (Vertical)"
+msgstr "Di Atas Kalender (Vertikal)"
+
+#: prefs.js:482
+msgid "Left of Calendar (GNOME Default)"
+msgstr "Di Kiri Kalender (Bawaan GNOME)"
+
+#: prefs.js:483
+msgid "Right of Calendar"
+msgstr "Di Kanan Kalender"
+
+#: prefs.js:487
+msgid "macOS-Style Date & Time Format"
+msgstr "Format Tanggal & Jam ala macOS"
+
+#: prefs.js:488
+msgid "Example: Sat Jun 13  7:10 PM"
+msgstr "Contoh: Sat Jun 13  7:10 PM"
+
+#: prefs.js:491
+msgid "Use 24-Hour Format"
+msgstr "Gunakan Format 24 Jam"
+
+#: prefs.js:492
+msgid "Example: Sat Jun 13  19:10"
+msgstr "Contoh: Sat Jun 13  19:10"
+
+#: prefs.js:495
+msgid "Show Seconds in Clock"
+msgstr "Tampilkan Detik pada Jam"
+
+#: prefs.js:496
+msgid "Updates the clock every second"
+msgstr "Memperbarui jam setiap detik"
+
+#: prefs.js:499
+msgid "Custom strftime Format (leave empty for auto, e.g. %a %d %b %H:%M)"
+msgstr "Format strftime Kustom (kosongkan untuk otomatis, mis. %a %d %b %H:%M)"
+
+#: prefs.js:502
+msgid "macOS Control Center Icon"
+msgstr "Ikon Control Center macOS"
+
+#: prefs.js:503
+msgid "Shows the macOS-style dual toggle icon on the Quick Settings button"
+msgstr "Menampilkan ikon dua sakelar ala macOS pada tombol Quick Settings"
+
+#: prefs.js:506
+msgid "Capsule Battery Indicator (Golden Gate)"
+msgstr "Indikator Baterai Kapsul (Golden Gate)"
+
+#: prefs.js:507
+msgid ""
+"Adds a subtle capsule background to the battery percentage in the top bar"
+msgstr "Memberi latar kapsul lembut pada persentase baterai di top bar"
+
+#: prefs.js:516
+msgid "Global Menu"
+msgstr "Global Menu"
+
+#: prefs.js:521
+msgid "3-Layer Global Menu"
+msgstr "Global Menu 3-Lapis"
+
+#: prefs.js:522
+msgid ""
+"Displays the active application menu (File, Edit, View, Window, etc.) in the "
+"top bar with DBusMenu, GTK Native/Actions, and adaptive profile support."
+msgstr ""
+"Menampilkan menu aplikasi aktif (File, Edit, View, Window, dst.) di top bar "
+"dengan dukungan DBusMenu, GTK Native/Actions, dan profil adaptif."
+
+#: prefs.js:526
+msgid "Enable Global Menu"
+msgstr "Aktifkan Global Menu"
+
+#: prefs.js:527
+msgid "Disable if you only want Liquid Glass styling & panel widgets"
+msgstr "Matikan jika hanya ingin menggunakan gaya Liquid Glass & widget panel"
+
+#: prefs.js:530
+msgid "Show Active App Name (Bold)"
+msgstr "Tampilkan Nama Aplikasi Aktif (Tebal)"
+
+#: prefs.js:531
+msgid "Like the bold \"Finder\" label on the left of the macOS top bar"
+msgstr "Seperti label \"Finder\" tebal di sisi kiri top bar macOS"
+
+#: prefs.js:534
+msgid "Enable Per-App Adaptive Menus"
+msgstr "Aktifkan Menu Adaptif Per-Aplikasi"
+
+#: prefs.js:535
+msgid "Shows smart menus for Wayland/GTK4 apps that do not export a menubar"
+msgstr ""
+"Menampilkan menu pintar untuk aplikasi Wayland/GTK4 yang tidak mengekspor "
+"menubar"
+
+#: prefs.js:538
+msgid "Show Desktop Menu When No Window Is Focused"
+msgstr "Tampilkan Menu Desktop saat Tidak Ada Jendela Fokus"
+
+#: prefs.js:539
+msgid "Displays a Desktop/Finder menu when on an empty desktop"
+msgstr "Menampilkan menu Desktop/Finder saat berada di desktop kosong"
+
+#: prefs.js:542
+msgid "Hide Global Menu in Overview"
+msgstr "Sembunyikan Global Menu saat Overview Terbuka"
+
+#: prefs.js:543
+msgid "Keeps GNOME Overview clean and uncluttered"
+msgstr "Menjaga tampilan GNOME Overview tetap bersih"
+
+#: prefs.js:546
+msgid "Maximum Top-Level Menu Items"
+msgstr "Maksimal Jumlah Menu Utama"
+
+#: prefs.js:547
+msgid "Limits menu buttons so they do not overlap the center/right area"
+msgstr "Membatasi jumlah tombol menu agar tidak menabrak area tengah/kanan"
+
+#: prefs.js:550
+msgid "Maximum App Name Length"
+msgstr "Panjang Maksimal Nama Aplikasi"
+
+#: prefs.js:551
+msgid "Number of characters before truncating with \"…\""
+msgstr "Jumlah karakter sebelum dipotong dengan \"…\""
+
+#: prefs.js:560
+msgid "Panel Widgets"
+msgstr "Widget Panel"
+
+#: prefs.js:565
+msgid "Hardware Temperature Sensor (Freon Replacement)"
+msgstr "Sensor Suhu Hardware (Pengganti Freon)"
+
+#: prefs.js:566
+msgid ""
+"Reads directly from sysfs hwmon/thermal without external extensions or "
+"processes."
+msgstr ""
+"Membaca langsung dari sysfs hwmon/thermal tanpa ekstensi atau proses "
+"eksternal."
+
+#: prefs.js:570
+msgid "Enable Temperature Sensor Widget"
+msgstr "Aktifkan Widget Sensor Suhu"
+
+#: prefs.js:571
+msgid ""
+"Shows CPU/hardware temperature directly in the top bar with a full sensor "
+"list in the dropdown"
+msgstr ""
+"Menampilkan suhu CPU/hardware langsung di top bar beserta daftar semua "
+"sensor di dropdown"
+
+#: prefs.js:573
+msgid "Temperature Unit"
+msgstr "Satuan Suhu"
+
+#: prefs.js:574
+msgid "Celsius (°C)"
+msgstr "Celsius (°C)"
+
+#: prefs.js:575
+msgid "Fahrenheit (°F)"
+msgstr "Fahrenheit (°F)"
+
+#: prefs.js:579
+msgid "Refresh Interval (Seconds)"
+msgstr "Interval Pembaruan (Detik)"
+
+#: prefs.js:580
+msgid "How often the temperature sensors are polled"
+msgstr "Seberapa sering suhu dibaca ulang"
+
+#: prefs.js:583
+msgid "Show Thermometer Icon"
+msgstr "Tampilkan Ikon Termometer"
+
+#: prefs.js:584
+msgid "Displays a small icon next to the temperature readout"
+msgstr "Menampilkan ikon kecil di sebelah angka suhu"
+
+#: prefs.js:588
+msgid "Spotlight Search"
+msgstr "Spotlight Search"
+
+#: prefs.js:591
+msgid "Enable Spotlight Search Button"
+msgstr "Aktifkan Tombol Spotlight Search"
+
+#: prefs.js:592
+msgid ""
+"Magnifying glass icon on the right side of the top bar to open GNOME quick "
+"search"
+msgstr ""
+"Ikon kaca pembesar di sisi kanan top bar untuk membuka pencarian cepat GNOME"
+
+#: prefs.js:597
+msgid "Clipboard History (Clipboard Indicator Replacement)"
+msgstr "Clipboard History (Pengganti Clipboard Indicator)"
+
+#: prefs.js:598
+msgid "Saves copied text history with quick search directly from the top bar."
+msgstr ""
+"Menyimpan riwayat teks salinan dengan pencarian cepat langsung dari top bar."
+
+#: prefs.js:602
+msgid "Enable Clipboard History Widget"
+msgstr "Aktifkan Widget Clipboard History"
+
+#: prefs.js:603
+msgid "Click an item in the dropdown to copy it back to the clipboard"
+msgstr "Klik item di dropdown untuk menyalin kembali ke clipboard"
+
+#: prefs.js:606
+msgid "Maximum History Entries"
+msgstr "Jumlah Maksimal Riwayat"
+
+#: prefs.js:609
+msgid "Preview Text Length"
+msgstr "Panjang Teks Pratinjau"
+
+#: prefs.js:609
+msgid "Maximum number of characters per history entry"
+msgstr "Jumlah karakter maksimal tiap baris riwayat"
+
+#: prefs.js:613
+msgid "Media Now Playing (Optional)"
+msgstr "Media Now Playing (Opsional)"
+
+#: prefs.js:616
+msgid "Enable MPRIS Media Widget"
+msgstr "Aktifkan Widget Media MPRIS"
+
+#: prefs.js:617
+msgid ""
+"Shows the currently playing media title with Play/Pause/Prev/Next controls"
+msgstr ""
+"Menampilkan judul media yang sedang diputar beserta kontrol Play/Pause/Prev/"
+"Next"
+
+#: prefs.js:635
+msgid "About"
+msgstr "Tentang"
+
+#: prefs.js:669
+msgid "All-in-One macOS Liquid Glass Suite for GNOME Shell"
+msgstr "All-in-One macOS Liquid Glass Suite untuk GNOME Shell"
+
+#: prefs.js:676
+#, javascript-format
+msgid "Version %s"
+msgstr "Versi %s"
+
+#: prefs.js:683
+msgid "Extension Information"
+msgstr "Informasi Ekstensi"
+
+#: prefs.js:686
+msgid "Author"
+msgstr "Pembuat"
+
+#: prefs.js:687 prefs.js:705
+msgid "License"
+msgstr "Lisensi"
+
+#: prefs.js:688
+msgid "Version"
+msgstr "Versi"
+
+#: prefs.js:689
+msgid "GNOME Shell"
+msgstr "GNOME Shell"
+
+#: prefs.js:690
+msgid "UUID"
+msgstr "UUID"
+
+#: prefs.js:707
+msgid "MIT License Text"
+msgstr "Teks Lisensi MIT"

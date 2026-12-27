@@ -1,0 +1,758 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Siti Arwiyah, S.Kom
+# This file is distributed under the same license as the Arwi Panel package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Arwi Panel 3\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-27 16:33+0700\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: prefs.js:239
+msgid "Liquid Glass"
+msgstr ""
+
+#: prefs.js:244
+msgid "Liquid Glass Theme (macOS Tahoe & Golden Gate)"
+msgstr ""
+
+#: prefs.js:245
+msgid ""
+"Customize the visual style of the top bar, dropdown menus, and Control "
+"Center live."
+msgstr ""
+
+#: prefs.js:248
+msgid "Appearance Preset"
+msgstr ""
+
+#: prefs.js:249
+msgid "Adaptive automatically follows GNOME dark/light mode"
+msgstr ""
+
+#: prefs.js:250
+msgid "Adaptive (Tahoe Dark / Golden Gate Light)"
+msgstr ""
+
+#: prefs.js:251
+msgid "macOS Tahoe / 27 Dark Liquid Glass"
+msgstr ""
+
+#: prefs.js:252
+msgid "macOS Golden Gate Light Glass"
+msgstr ""
+
+#: prefs.js:253
+msgid "Full Transparent (Blends with Wallpaper)"
+msgstr ""
+
+#: prefs.js:254
+msgid "Frosted Glass (Soft Blur)"
+msgstr ""
+
+#: prefs.js:255
+msgid "Custom Tint Color"
+msgstr ""
+
+#: prefs.js:259
+msgid "Enable Liquid Glass Styling on Top Panel"
+msgstr ""
+
+#: prefs.js:260
+msgid "Controls transparency, sizing, and capsule effects for panel buttons"
+msgstr ""
+
+#: prefs.js:263
+msgid "Enable Liquid Glass Styling on Menus & Calendar"
+msgstr ""
+
+#: prefs.js:264
+msgid "Applies a clean transparent glass effect to dropdown menus"
+msgstr ""
+
+#: prefs.js:267
+msgid "Enable Control Center Liquid Glass"
+msgstr ""
+
+#: prefs.js:268
+msgid ""
+"Transforms Quick Settings into macOS Tahoe/Golden Gate glass capsule tiles"
+msgstr ""
+
+#: prefs.js:271
+msgid "Dynamic Panel Opacity when Maximized"
+msgstr ""
+
+#: prefs.js:272
+msgid ""
+"Automatically increases panel background visibility when a window is "
+"maximized"
+msgstr ""
+
+#: prefs.js:276
+msgid "Glass Effect & Color Tuning"
+msgstr ""
+
+#: prefs.js:279
+msgid "Top Panel Background Opacity"
+msgstr ""
+
+#: prefs.js:280
+msgid "0% for full transparency blending with the wallpaper"
+msgstr ""
+
+#: prefs.js:283
+msgid "Popup & Control Center Glass Opacity"
+msgstr ""
+
+#: prefs.js:284
+msgid "Adjusts the translucency of dropdown menus and Quick Settings"
+msgstr ""
+
+#: prefs.js:287
+msgid "Top Panel Backdrop Blur (Experimental)"
+msgstr ""
+
+#: prefs.js:288
+msgid ""
+"Enables Shell.BlurEffect behind the top bar (disable if GPU load feels heavy)"
+msgstr ""
+
+#: prefs.js:291
+msgid "Backdrop Blur Radius"
+msgstr ""
+
+#: prefs.js:292
+msgid "Glass blur intensity when Backdrop Blur is enabled"
+msgstr ""
+
+#: prefs.js:294
+msgid "Accent Color"
+msgstr ""
+
+#: prefs.js:295
+msgid "Used for active Control Center tiles & menu item highlights"
+msgstr ""
+
+#: prefs.js:296
+msgid "macOS Liquid Blue"
+msgstr ""
+
+#: prefs.js:297
+msgid "Follow GNOME System Accent Color"
+msgstr ""
+
+#: prefs.js:298
+msgid "Custom Color"
+msgstr ""
+
+#: prefs.js:302
+msgid "Custom Accent Color"
+msgstr ""
+
+#: prefs.js:302
+msgid "Applies when Accent Color is set to Custom Color"
+msgstr ""
+
+#: prefs.js:305
+msgid "Base Glass Color (Custom Tint)"
+msgstr ""
+
+#: prefs.js:305
+msgid "Applies when Appearance Preset is set to Custom Tint"
+msgstr ""
+
+#: prefs.js:310
+msgid "Overview & App Grid Background"
+msgstr ""
+
+#: prefs.js:311
+msgid ""
+"Replace the gray background when pressing Super or opening the app grid with "
+"a subtly blurred active wallpaper."
+msgstr ""
+
+#: prefs.js:315
+msgid "Blurred Wallpaper in Overview & App Grid"
+msgstr ""
+
+#: prefs.js:316
+msgid ""
+"Follows the system wallpaper (including light/dark mode & wallpaper changes)"
+msgstr ""
+
+#: prefs.js:319
+msgid "Overview Wallpaper Blur Level"
+msgstr ""
+
+#: prefs.js:320
+msgid "0 px for sharp without blur; 18–30 px for a smooth subtle blur"
+msgstr ""
+
+#: prefs.js:323
+msgid "Overview Wallpaper Brightness"
+msgstr ""
+
+#: prefs.js:324
+msgid "Slightly dimmed (65–80%) keeps app icons & text easy to read"
+msgstr ""
+
+#: prefs.js:328
+msgid "Recovery"
+msgstr ""
+
+#: prefs.js:331
+msgid "Reset All Arwi Panel Settings"
+msgstr ""
+
+#: prefs.js:332
+msgid "Restore all configuration options to their stable default values"
+msgstr ""
+
+#: prefs.js:336
+msgid "Reset Defaults"
+msgstr ""
+
+#: prefs.js:355
+msgid "Panel & Size"
+msgstr ""
+
+#: prefs.js:360
+msgid "Top Panel Size & Shape"
+msgstr ""
+
+#: prefs.js:361
+msgid ""
+"Adjust height, shape (Full-Width, Floating, Islands), and text/icon "
+"proportions."
+msgstr ""
+
+#: prefs.js:364
+msgid "Top Panel Shape"
+msgstr ""
+
+#: prefs.js:365
+msgid ""
+"Full-Width is closest to native macOS; Floating & Islands use floating "
+"capsule styling"
+msgstr ""
+
+#: prefs.js:366
+msgid "Full-Width (Native macOS)"
+msgstr ""
+
+#: prefs.js:367
+msgid "Floating Glass Bar"
+msgstr ""
+
+#: prefs.js:368
+msgid "Floating Glass Islands (Left / Center / Right)"
+msgstr ""
+
+#: prefs.js:372
+msgid "Top Panel Height"
+msgstr ""
+
+#: prefs.js:372
+msgid "Slim macOS default is around 28–32 px"
+msgstr ""
+
+#: prefs.js:375
+msgid "Panel Font Size"
+msgstr ""
+
+#: prefs.js:375
+msgid "0 = use system theme default size"
+msgstr ""
+
+#: prefs.js:378
+msgid "Panel Icon Size"
+msgstr ""
+
+#: prefs.js:378
+msgid "Size of symbolic icons in the top bar"
+msgstr ""
+
+#: prefs.js:381
+msgid "Panel Button Horizontal Padding"
+msgstr ""
+
+#: prefs.js:381
+msgid "Left-right spacing between menu buttons & indicators"
+msgstr ""
+
+#: prefs.js:386
+msgid "Panel Dropdown Menu Size"
+msgstr ""
+
+#: prefs.js:387
+msgid ""
+"Shrink or adjust the menu list size when clicking the System Logo, File/"
+"Edit, or other panel icons."
+msgstr ""
+
+#: prefs.js:391
+msgid "Menu List Font Size"
+msgstr ""
+
+#: prefs.js:391
+msgid "Compact default is 12 px; lower down to 9 px if it feels too large"
+msgstr ""
+
+#: prefs.js:394
+msgid "Item Vertical Padding / Height"
+msgstr ""
+
+#: prefs.js:394
+msgid "Adjusts top-bottom spacing of each menu row (1–14 px)"
+msgstr ""
+
+#: prefs.js:397
+msgid "Item Horizontal Padding"
+msgstr ""
+
+#: prefs.js:397
+msgid "Adjusts left-right spacing inside each menu row (4–20 px)"
+msgstr ""
+
+#: prefs.js:400
+msgid "Dropdown Menu Container Padding"
+msgstr ""
+
+#: prefs.js:400
+msgid "Adjusts inner edge spacing of the menu box (2–12 px)"
+msgstr ""
+
+#: prefs.js:405
+msgid "Calendar & Notifications Size"
+msgstr ""
+
+#: prefs.js:406
+msgid ""
+"Shrink or adjust the scale of the date, calendar, weather, and notification "
+"popup when clicking the clock."
+msgstr ""
+
+#: prefs.js:410
+msgid "Calendar & Notifications Scale"
+msgstr ""
+
+#: prefs.js:411
+msgid ""
+"Compact default is 75%; slide left (down to 60%) for smaller or 100% for "
+"GNOME standard"
+msgstr ""
+
+#: prefs.js:417
+msgid "Floating / Islands Settings"
+msgstr ""
+
+#: prefs.js:418
+msgid "Only applies when Top Panel Shape is set to Floating or Islands."
+msgstr ""
+
+#: prefs.js:422
+msgid "Top Margin"
+msgstr ""
+
+#: prefs.js:422
+msgid "Distance of the panel from the top edge of the screen"
+msgstr ""
+
+#: prefs.js:425
+msgid "Left & Right Margin"
+msgstr ""
+
+#: prefs.js:425
+msgid "Distance of the panel from the side edges of the screen"
+msgstr ""
+
+#: prefs.js:428
+msgid "Corner Radius (Border Radius)"
+msgstr ""
+
+#: prefs.js:428
+msgid "Corner curvature of the floating panel"
+msgstr ""
+
+#: prefs.js:437
+msgid "macOS Layout"
+msgstr ""
+
+#: prefs.js:442
+msgid "Left Panel Side (Kiwi Replacement)"
+msgstr ""
+
+#: prefs.js:443
+msgid ""
+"Replace the Activities button with a macOS-style system logo menu in the top-"
+"left corner."
+msgstr ""
+
+#: prefs.js:447
+msgid "Hide Activities Button"
+msgstr ""
+
+#: prefs.js:448
+msgid "Removes the default GNOME Activities pill indicator"
+msgstr ""
+
+#: prefs.js:451
+msgid "Show System Logo Menu on Left"
+msgstr ""
+
+#: prefs.js:452
+msgid ""
+"Contains About This System, Settings, Arwi Preferences, Sleep, Restart, Shut "
+"Down"
+msgstr ""
+
+#: prefs.js:454
+msgid "System Logo Icon Style"
+msgstr ""
+
+#: prefs.js:455
+msgid "Choose the symbol shown in the top-left corner"
+msgstr ""
+
+#: prefs.js:456
+msgid "Apple / macOS Logo (Arwi Default)"
+msgstr ""
+
+#: prefs.js:457
+msgid "Linux Distro Logo"
+msgstr ""
+
+#: prefs.js:458
+msgid "GNOME Start Icon"
+msgstr ""
+
+#: prefs.js:459
+msgid "Custom Icon (SVG/PNG Path)"
+msgstr ""
+
+#: prefs.js:463
+msgid "Custom Icon File Path (optional)"
+msgstr ""
+
+#: prefs.js:468
+msgid "Clock, Calendar & Notifications (Frippery Move Clock Replacement)"
+msgstr ""
+
+#: prefs.js:471
+msgid "Clock & Date Position"
+msgstr ""
+
+#: prefs.js:472
+msgid "macOS places the clock at the far right of the panel"
+msgstr ""
+
+#: prefs.js:473
+msgid "Right (macOS-style)"
+msgstr ""
+
+#: prefs.js:474
+msgid "Center (GNOME Default)"
+msgstr ""
+
+#: prefs.js:475
+msgid "Left"
+msgstr ""
+
+#: prefs.js:478
+msgid "Notification List Position"
+msgstr ""
+
+#: prefs.js:479
+msgid ""
+"Choose where the notification panel appears relative to the calendar when "
+"clicking the clock"
+msgstr ""
+
+#: prefs.js:480
+msgid "Below Calendar (Vertical)"
+msgstr ""
+
+#: prefs.js:481
+msgid "Above Calendar (Vertical)"
+msgstr ""
+
+#: prefs.js:482
+msgid "Left of Calendar (GNOME Default)"
+msgstr ""
+
+#: prefs.js:483
+msgid "Right of Calendar"
+msgstr ""
+
+#: prefs.js:487
+msgid "macOS-Style Date & Time Format"
+msgstr ""
+
+#: prefs.js:488
+msgid "Example: Sat Jun 13  7:10 PM"
+msgstr ""
+
+#: prefs.js:491
+msgid "Use 24-Hour Format"
+msgstr ""
+
+#: prefs.js:492
+msgid "Example: Sat Jun 13  19:10"
+msgstr ""
+
+#: prefs.js:495
+msgid "Show Seconds in Clock"
+msgstr ""
+
+#: prefs.js:496
+msgid "Updates the clock every second"
+msgstr ""
+
+#: prefs.js:499
+msgid "Custom strftime Format (leave empty for auto, e.g. %a %d %b %H:%M)"
+msgstr ""
+
+#: prefs.js:502
+msgid "macOS Control Center Icon"
+msgstr ""
+
+#: prefs.js:503
+msgid "Shows the macOS-style dual toggle icon on the Quick Settings button"
+msgstr ""
+
+#: prefs.js:506
+msgid "Capsule Battery Indicator (Golden Gate)"
+msgstr ""
+
+#: prefs.js:507
+msgid ""
+"Adds a subtle capsule background to the battery percentage in the top bar"
+msgstr ""
+
+#: prefs.js:516
+msgid "Global Menu"
+msgstr ""
+
+#: prefs.js:521
+msgid "3-Layer Global Menu"
+msgstr ""
+
+#: prefs.js:522
+msgid ""
+"Displays the active application menu (File, Edit, View, Window, etc.) in the "
+"top bar with DBusMenu, GTK Native/Actions, and adaptive profile support."
+msgstr ""
+
+#: prefs.js:526
+msgid "Enable Global Menu"
+msgstr ""
+
+#: prefs.js:527
+msgid "Disable if you only want Liquid Glass styling & panel widgets"
+msgstr ""
+
+#: prefs.js:530
+msgid "Show Active App Name (Bold)"
+msgstr ""
+
+#: prefs.js:531
+msgid "Like the bold \"Finder\" label on the left of the macOS top bar"
+msgstr ""
+
+#: prefs.js:534
+msgid "Enable Per-App Adaptive Menus"
+msgstr ""
+
+#: prefs.js:535
+msgid "Shows smart menus for Wayland/GTK4 apps that do not export a menubar"
+msgstr ""
+
+#: prefs.js:538
+msgid "Show Desktop Menu When No Window Is Focused"
+msgstr ""
+
+#: prefs.js:539
+msgid "Displays a Desktop/Finder menu when on an empty desktop"
+msgstr ""
+
+#: prefs.js:542
+msgid "Hide Global Menu in Overview"
+msgstr ""
+
+#: prefs.js:543
+msgid "Keeps GNOME Overview clean and uncluttered"
+msgstr ""
+
+#: prefs.js:546
+msgid "Maximum Top-Level Menu Items"
+msgstr ""
+
+#: prefs.js:547
+msgid "Limits menu buttons so they do not overlap the center/right area"
+msgstr ""
+
+#: prefs.js:550
+msgid "Maximum App Name Length"
+msgstr ""
+
+#: prefs.js:551
+msgid "Number of characters before truncating with \"…\""
+msgstr ""
+
+#: prefs.js:560
+msgid "Panel Widgets"
+msgstr ""
+
+#: prefs.js:565
+msgid "Hardware Temperature Sensor (Freon Replacement)"
+msgstr ""
+
+#: prefs.js:566
+msgid ""
+"Reads directly from sysfs hwmon/thermal without external extensions or "
+"processes."
+msgstr ""
+
+#: prefs.js:570
+msgid "Enable Temperature Sensor Widget"
+msgstr ""
+
+#: prefs.js:571
+msgid ""
+"Shows CPU/hardware temperature directly in the top bar with a full sensor "
+"list in the dropdown"
+msgstr ""
+
+#: prefs.js:573
+msgid "Temperature Unit"
+msgstr ""
+
+#: prefs.js:574
+msgid "Celsius (°C)"
+msgstr ""
+
+#: prefs.js:575
+msgid "Fahrenheit (°F)"
+msgstr ""
+
+#: prefs.js:579
+msgid "Refresh Interval (Seconds)"
+msgstr ""
+
+#: prefs.js:580
+msgid "How often the temperature sensors are polled"
+msgstr ""
+
+#: prefs.js:583
+msgid "Show Thermometer Icon"
+msgstr ""
+
+#: prefs.js:584
+msgid "Displays a small icon next to the temperature readout"
+msgstr ""
+
+#: prefs.js:588
+msgid "Spotlight Search"
+msgstr ""
+
+#: prefs.js:591
+msgid "Enable Spotlight Search Button"
+msgstr ""
+
+#: prefs.js:592
+msgid ""
+"Magnifying glass icon on the right side of the top bar to open GNOME quick "
+"search"
+msgstr ""
+
+#: prefs.js:597
+msgid "Clipboard History (Clipboard Indicator Replacement)"
+msgstr ""
+
+#: prefs.js:598
+msgid "Saves copied text history with quick search directly from the top bar."
+msgstr ""
+
+#: prefs.js:602
+msgid "Enable Clipboard History Widget"
+msgstr ""
+
+#: prefs.js:603
+msgid "Click an item in the dropdown to copy it back to the clipboard"
+msgstr ""
+
+#: prefs.js:606
+msgid "Maximum History Entries"
+msgstr ""
+
+#: prefs.js:609
+msgid "Preview Text Length"
+msgstr ""
+
+#: prefs.js:609
+msgid "Maximum number of characters per history entry"
+msgstr ""
+
+#: prefs.js:613
+msgid "Media Now Playing (Optional)"
+msgstr ""
+
+#: prefs.js:616
+msgid "Enable MPRIS Media Widget"
+msgstr ""
+
+#: prefs.js:617
+msgid ""
+"Shows the currently playing media title with Play/Pause/Prev/Next controls"
+msgstr ""
+
+#: prefs.js:635
+msgid "About"
+msgstr ""
+
+#: prefs.js:669
+msgid "All-in-One macOS Liquid Glass Suite for GNOME Shell"
+msgstr ""
+
+#: prefs.js:676
+#, javascript-format
+msgid "Version %s"
+msgstr ""
+
+#: prefs.js:683
+msgid "Extension Information"
+msgstr ""
+
+#: prefs.js:686
+msgid "Author"
+msgstr ""
+
+#: prefs.js:687 prefs.js:705
+msgid "License"
+msgstr ""
+
+#: prefs.js:688
+msgid "Version"
+msgstr ""
+
+#: prefs.js:689
+msgid "GNOME Shell"
+msgstr ""
+
+#: prefs.js:690
+msgid "UUID"
+msgstr ""
+
+#: prefs.js:707
+msgid "MIT License Text"
+msgstr ""

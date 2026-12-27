@@ -1,0 +1,12 @@
+{
+  "uuid": "arwi-panel@arwiyah",
+  "name": "Arwi Panel",
+  "description": "All-in-one macOS Tahoe & Golden Gate (Liquid Glass) suite for GNOME Shell 51: Global Menu, Top Panel & Control Center Liquid Glass styling, macOS layout, and integrated panel widgets.",
+  "url": "https://github.com/derisamedia/Arwi-Panel",
+  "settings-schema": "org.gnome.shell.extensions.arwi-panel",
+  "gettext-domain": "arwi-panel",
+  "shell-version": [
+    "51"
+  ],
+  "version-name": "3.0"
+}

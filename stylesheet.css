@@ -1,0 +1,109 @@
+/* Arwi Panel v3 - Base Static Stylesheet
+ * Gaya dinamis Liquid Glass (tinggi panel, warna kaca, Control Center, popup)
+ * dimuat secara dinamis oleh modules/themeEngine.js agar dapat diubah live dari Preferences.
+ */
+
+/* Global Menu */
+.arwi-global-menu-box {
+    spacing: 1px;
+}
+
+.arwi-menu-button {
+    -natural-hpadding: 8px;
+    -minimum-hpadding: 5px;
+}
+
+.arwi-app-name-label {
+    font-weight: 700;
+}
+
+.arwi-menu-label {
+    font-weight: 500;
+}
+
+.arwi-menu-shortcut {
+    font-size: 0.9em;
+    padding-left: 24px;
+}
+
+/* System Logo Button */
+.arwi-system-logo-button {
+    -natural-hpadding: 9px;
+    -minimum-hpadding: 6px;
+}
+
+.arwi-system-logo-icon {
+    icon-size: 1.15em;
+}
+
+.arwi-system-header-title {
+    font-weight: 700;
+    font-size: 1.05em;
+}
+
+.arwi-system-header-subtitle {
+    font-size: 0.85em;
+    opacity: 0.72;
+}
+
+/* Integrated Panel Widgets */
+.arwi-widget-box {
+    spacing: 4px;
+}
+
+.arwi-temp-label {
+    font-weight: 600;
+    font-feature-settings: "tnum";
+}
+
+.arwi-temp-icon {
+    icon-size: 1em;
+}
+
+.arwi-sensor-value {
+    font-weight: 600;
+    font-feature-settings: "tnum";
+    padding-left: 20px;
+}
+
+.arwi-search-icon {
+    icon-size: 1.05em;
+}
+
+.arwi-clipboard-icon {
+    icon-size: 1.05em;
+}
+
+.arwi-clipboard-search-box {
+    padding: 4px 8px 6px 8px;
+}
+
+.arwi-clipboard-search-entry {
+    border-radius: 10px;
+    padding: 5px 10px;
+    min-width: 220px;
+}
+
+.arwi-clipboard-empty {
+    opacity: 0.65;
+    font-style: italic;
+}
+
+.arwi-media-label {
+    max-width: 160px;
+    font-weight: 500;
+}
+
+.arwi-media-controls-box {
+    spacing: 10px;
+    padding: 4px 8px;
+}
+
+.arwi-media-ctrl-btn {
+    border-radius: 999px;
+    padding: 6px 10px;
+}
+
+.arwi-cc-icon {
+    icon-size: 1.1em;
+}

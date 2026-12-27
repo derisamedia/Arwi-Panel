@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="arwi-panel">
+  <schema id="org.gnome.shell.extensions.arwi-panel" path="/org/gnome/shell/extensions/arwi-panel/">
+
+    <!-- ===================== TAMPILAN LIQUID GLASS ===================== -->
+    <key name="glass-preset" type="s">
+      <default>'adaptive'</default>
+      <summary>Liquid Glass visual preset</summary>
+      <description>Preset visual: adaptive, tahoe-dark, golden-gate-light, transparent, frosted, custom.</description>
+    </key>
+
+    <key name="enable-panel-styling" type="b">
+      <default>true</default>
+      <summary>Enable Top Panel Liquid Glass styling</summary>
+    </key>
+
+    <key name="enable-popup-glass" type="b">
+      <default>true</default>
+      <summary>Enable Popup Menu Liquid Glass styling</summary>
+    </key>
+
+    <key name="enable-control-center-glass" type="b">
+      <default>true</default>
+      <summary>Enable Quick Settings / Control Center Liquid Glass styling</summary>
+    </key>
+
+    <key name="enable-backdrop-blur" type="b">
+      <default>false</default>
+      <summary>Enable backdrop blur effect on glass surfaces</summary>
+      <description>Mengaktifkan Shell.BlurEffect pada panel atau permukaan kaca (opsional demi kestabilan GPU).</description>
+    </key>
+
+    <key name="blur-radius" type="i">
+      <range min="6" max="60"/>
+      <default>24</default>
+      <summary>Backdrop blur radius</summary>
+    </key>
+
+    <key name="enable-overview-wallpaper" type="b">
+      <default>true</default>
+      <summary>Show blurred system wallpaper behind GNOME Overview and App Grid</summary>
+    </key>
+
+    <key name="overview-blur-radius" type="i">
+      <range min="0" max="90"/>
+      <default>24</default>
+      <summary>Overview and App Grid wallpaper blur radius in pixels</summary>
+    </key>
+
+    <key name="overview-blur-brightness" type="i">
+      <range min="30" max="100"/>
+      <default>72</default>
+      <summary>Overview and App Grid wallpaper brightness percentage</summary>
+    </key>
+
+    <key name="panel-opacity" type="i">
+      <range min="0" max="100"/>
+      <default>22</default>
+      <summary>Top panel background opacity percentage</summary>
+    </key>
+
+    <key name="glass-opacity" type="i">
+      <range min="10" max="95"/>
+      <default>62</default>
+      <summary>Glass popup and Control Center opacity percentage</summary>
+    </key>
+
+    <key name="border-glow-strength" type="i">
+      <range min="0" max="100"/>
+      <default>0</default>
+      <summary>Deprecated border glow intensity (disabled)</summary>
+    </key>
+
+    <key name="dynamic-panel-opacity" type="b">
+      <default>true</default>
+      <summary>Increase panel opacity when a window is maximized</summary>
+    </key>
+
+    <key name="accent-color-mode" type="s">
+      <default>'macos-blue'</default>
+      <summary>Accent color mode (system, macos-blue, custom)</summary>
+    </key>
+
+    <key name="custom-accent-color" type="s">
+      <default>'#0A84FF'</default>
+      <summary>Custom accent hex color</summary>
+    </key>
+
+    <key name="custom-glass-tint" type="s">
+      <default>'#1C1E26'</default>
+      <summary>Custom glass tint hex color</summary>
+    </key>
+
+    <!-- ===================== UKURAN & BENTUK PANEL ===================== -->
+    <key name="panel-height" type="i">
+      <range min="24" max="48"/>
+      <default>30</default>
+      <summary>Top panel height in pixels</summary>
+    </key>
+
+    <key name="panel-style" type="s">
+      <default>'full'</default>
+      <summary>Top panel shape style (full, floating, islands)</summary>
+    </key>
+
+    <key name="panel-margin-top" type="i">
+      <range min="0" max="16"/>
+      <default>6</default>
+      <summary>Top margin for floating or islands panel style</summary>
+    </key>
+
+    <key name="panel-margin-x" type="i">
+      <range min="0" max="32"/>
+      <default>10</default>
+      <summary>Horizontal margin for floating or islands panel style</summary>
+    </key>
+
+    <key name="panel-border-radius" type="i">
+      <range min="0" max="24"/>
+      <default>14</default>
+      <summary>Corner radius for floating or islands panel style</summary>
+    </key>
+
+    <key name="panel-font-size" type="i">
+      <range min="0" max="20"/>
+      <default>13</default>
+      <summary>Top panel font size in pixels (0 = system default)</summary>
+    </key>
+
+    <key name="panel-icon-size" type="i">
+      <range min="12" max="22"/>
+      <default>15</default>
+      <summary>Top panel symbolic icon size in pixels</summary>
+    </key>
+
+    <key name="panel-button-padding" type="i">
+      <range min="2" max="16"/>
+      <default>7</default>
+      <summary>Horizontal padding of panel buttons in pixels</summary>
+    </key>
+
+    <key name="popup-menu-font-size" type="i">
+      <range min="9" max="18"/>
+      <default>12</default>
+      <summary>Dropdown menu list font size in pixels</summary>
+    </key>
+
+    <key name="popup-menu-item-padding-y" type="i">
+      <range min="1" max="14"/>
+      <default>4</default>
+      <summary>Dropdown menu item vertical padding in pixels</summary>
+    </key>
+
+    <key name="popup-menu-item-padding-x" type="i">
+      <range min="4" max="20"/>
+      <default>10</default>
+      <summary>Dropdown menu item horizontal padding in pixels</summary>
+    </key>
+
+    <key name="popup-menu-padding" type="i">
+      <range min="2" max="12"/>
+      <default>4</default>
+      <summary>Dropdown menu outer container padding in pixels</summary>
+    </key>
+
+    <key name="datemenu-scale" type="i">
+      <range min="60" max="110"/>
+      <default>75</default>
+      <summary>Calendar and notification popover scale percentage</summary>
+    </key>
+
+    <!-- ===================== LAYOUT PANEL ALA MACOS ===================== -->
+    <key name="hide-activities-button" type="b">
+      <default>true</default>
+      <summary>Hide GNOME Activities button</summary>
+    </key>
+
+    <key name="enable-system-logo" type="b">
+      <default>true</default>
+      <summary>Show macOS-style System Logo menu on the far left</summary>
+    </key>
+
+    <key name="system-logo-style" type="s">
+      <default>'arwi'</default>
+      <summary>Logo icon style: arwi, distro, gnome, custom</summary>
+    </key>
+
+    <key name="system-logo-custom-path" type="s">
+      <default>''</default>
+      <summary>Custom SVG/PNG path for System Logo</summary>
+    </key>
+
+    <key name="clock-position" type="s">
+      <default>'right'</default>
+      <summary>Clock position in panel: right, center, left</summary>
+    </key>
+
+    <key name="clock-format-macos" type="b">
+      <default>true</default>
+      <summary>Format panel clock in macOS style (e.g. Sat Jun 13  7:10 PM)</summary>
+    </key>
+
+    <key name="clock-use-24h" type="b">
+      <default>false</default>
+      <summary>Use 24-hour clock format when macOS clock formatting is enabled</summary>
+    </key>
+
+    <key name="clock-show-seconds" type="b">
+      <default>false</default>
+      <summary>Show seconds in panel clock</summary>
+    </key>
+
+    <key name="clock-custom-format" type="s">
+      <default>''</default>
+      <summary>Optional custom strftime format for panel clock</summary>
+    </key>
+
+    <key name="notification-position" type="s">
+      <default>'below'</default>
+      <summary>Notification list position relative to calendar: below, above, left, right</summary>
+    </key>
+
+    <key name="enable-control-center-icon" type="b">
+      <default>true</default>
+      <summary>Show macOS Control Center toggle icon in Quick Settings button</summary>
+    </key>
+
+    <key name="enable-battery-pill" type="b">
+      <default>false</default>
+      <summary>Style battery indicator with macOS Golden Gate capsule look</summary>
+    </key>
+
+    <!-- ===================== GLOBAL MENU ===================== -->
+    <key name="enable-global-menu" type="b">
+      <default>true</default>
+      <summary>Enable macOS-style Global Menu</summary>
+    </key>
+
+    <key name="show-app-name" type="b">
+      <default>true</default>
+      <summary>Show bold active application name in Global Menu</summary>
+    </key>
+
+    <key name="enable-fallback-menus" type="b">
+      <default>true</default>
+      <summary>Enable adaptive fallback menus for apps without DBusMenu</summary>
+    </key>
+
+    <key name="show-on-desktop" type="b">
+      <default>true</default>
+      <summary>Show Desktop menu when no window is focused</summary>
+    </key>
+
+    <key name="hide-menu-in-overview" type="b">
+      <default>true</default>
+      <summary>Hide Global Menu while GNOME Overview is open</summary>
+    </key>
+
+    <key name="max-menu-items" type="i">
+      <range min="3" max="15"/>
+      <default>10</default>
+      <summary>Maximum number of top-level Global Menu items</summary>
+    </key>
+
+    <key name="max-app-name-length" type="i">
+      <range min="10" max="36"/>
+      <default>20</default>
+      <summary>Maximum length of displayed app name before ellipsis</summary>
+    </key>
+
+    <!-- ===================== WIDGET PANEL TERINTEGRASI ===================== -->
+    <key name="enable-temp-widget" type="b">
+      <default>true</default>
+      <summary>Enable CPU/Hardware Temperature panel widget</summary>
+    </key>
+
+    <key name="temp-unit" type="s">
+      <default>'celsius'</default>
+      <summary>Temperature unit: celsius or fahrenheit</summary>
+    </key>
+
+    <key name="temp-poll-interval" type="i">
+      <range min="2" max="30"/>
+      <default>4</default>
+      <summary>Temperature sensor refresh interval in seconds</summary>
+    </key>
+
+    <key name="temp-show-icon" type="b">
+      <default>true</default>
+      <summary>Show thermometer icon next to temperature</summary>
+    </key>
+
+    <key name="temp-selected-sensor" type="s">
+      <default>'auto'</default>
+      <summary>Selected sensor path or auto for CPU package</summary>
+    </key>
+
+    <key name="enable-search-widget" type="b">
+      <default>true</default>
+      <summary>Enable macOS Spotlight-style search icon in right panel</summary>
+    </key>
+
+    <key name="enable-clipboard-widget" type="b">
+      <default>true</default>
+      <summary>Enable built-in Clipboard History widget in right panel</summary>
+    </key>
+
+    <key name="clipboard-max-items" type="i">
+      <range min="5" max="50"/>
+      <default>20</default>
+      <summary>Maximum number of saved clipboard history entries</summary>
+    </key>
+
+    <key name="clipboard-preview-length" type="i">
+      <range min="20" max="80"/>
+      <default>42</default>
+      <summary>Maximum preview characters per clipboard entry</summary>
+    </key>
+
+    <key name="enable-media-widget" type="b">
+      <default>false</default>
+      <summary>Enable MPRIS Media Now Playing widget in panel</summary>
+    </key>
+
+  </schema>
+</schemalist>

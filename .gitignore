@@ -1,0 +1,13 @@
+# Build & extension packaging artifacts
+*.shell-extension.zip
+dist/
+schemas/gschemas.compiled
+locale/
+
+# Editor & OS files
+.DS_Store
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
