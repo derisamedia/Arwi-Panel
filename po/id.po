@@ -4,7 +4,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Arwi Panel 3\n"
+"Project-Id-Version: Arwi Panel 4\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-27 16:33+0700\n"
 "PO-Revision-Date: 2026-12-27 16:34+0700\n"

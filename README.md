@@ -1,4 +1,4 @@
-# Arwi Panel v3 — All-in-One macOS Liquid Glass Suite
+# Arwi Panel v4 — All-in-One macOS Liquid Glass Suite
 
 ![Arwi Panel Preview](preview/image.png)
 

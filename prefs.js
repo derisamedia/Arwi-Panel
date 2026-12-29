@@ -637,7 +637,7 @@ export default class ArwiPanelPreferences extends ExtensionPreferences {
         const _ = str => this.gettext(str);
         const meta = this.metadata ?? {};
         const appName = meta.name || 'Arwi Panel';
-        const version = meta['version-name'] || (meta.version !== undefined ? `${meta.version}` : '3.0');
+        const version = meta['version-name'] || (meta.version !== undefined ? `${meta.version}` : '4.0');
         const uuid = meta.uuid || 'arwi-panel@arwiyah';
         const shellVersions = Array.isArray(meta['shell-version'])
             ? meta['shell-version'].join(', ')

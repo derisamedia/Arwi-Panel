@@ -423,12 +423,18 @@ export class ThemeEngine {
             ? 'rgba(16, 24, 40, 0.10)'
             : 'rgba(255, 255, 255, 0.10)';
 
+        const ccSubRgb = isLight
+            ? {r: 244, g: 248, b: 255}
+            : {r: 24, g: 28, b: 40};
+
         return {
             isLight,
             panelBg: rgba(panelBgRgb, panelAlpha),
             panelBgMax: rgba(panelBgRgb, panelMaxAlpha),
             glassBg: rgba(glassBgRgb, glassAlpha),
             glassSubBg: rgba(popupBgRgb, clamp(popupAlpha + 0.04, 0.54, 0.96)),
+            ccBg: rgba(popupBgRgb, clamp(popupAlpha + 0.04, 0.80, 0.96)),
+            ccSubBg: rgba(ccSubRgb, clamp(popupAlpha + 0.08, 0.88, 0.98)),
             popupBg: rgba(popupBgRgb, popupAlpha),
             popupSubBg: isLight ? 'rgba(16, 24, 40, 0.06)' : 'rgba(6, 8, 14, 0.34)',
             tileBg: rgba(tileBgRgb, tileAlpha),
@@ -1450,12 +1456,16 @@ StLabel,
         if (enableCC) {
             chunks.push(`
 /* Liquid Glass Control Center (bersih tanpa border & tanpa bayangan) */
+.popup-menu-content.quick-settings,
 .quick-settings {
-    background-color: ${p.glassBg};
+    background-color: ${p.ccBg} !important;
+    background-image: none !important;
+    background-gradient-direction: none !important;
+    border-image: none !important;
     color: ${p.fg};
-    border-radius: 28px;
-    padding: 16px;
-    border: none;
+    border-radius: 28px !important;
+    padding: 16px !important;
+    border: none !important;
     text-shadow: none;
     box-shadow: none !important;
 }
@@ -1569,10 +1579,13 @@ StLabel,
 
 /* Quick Toggle Expanded Submenu */
 .quick-toggle-menu {
-    background-color: ${p.glassSubBg};
-    color: ${p.fg};
+    background-color: ${p.ccSubBg} !important;
+    background-image: none !important;
+    background-gradient-direction: none !important;
+    border-image: none !important;
+    color: ${p.fg} !important;
     border-radius: 22px;
-    border: none;
+    border: none !important;
     box-shadow: none !important;
 }
 
