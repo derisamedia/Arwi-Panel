@@ -103,6 +103,8 @@ export class PanelLayoutManager {
         this._clockMovedByUs = false;
         this._notifLayoutModified = false;
         this._origCalendarColXExpand = null;
+        this._originalBannerAlignment = null;
+        this._bannerAlignmentModified = false;
         this._panelAlive = false;
         this._destroyed = false;
     }
@@ -123,6 +125,7 @@ export class PanelLayoutManager {
         this._applyClockPosition();
         this._applyClockFormat();
         this._applyNotificationPosition();
+        this._applyNotificationBannerPosition();
         this._applyControlCenterIcon();
     }
 
@@ -150,6 +153,9 @@ export class PanelLayoutManager {
             break;
         case 'notification-position':
             this._applyNotificationPosition();
+            break;
+        case 'notification-banner-position':
+            this._applyNotificationBannerPosition();
             break;
         case 'enable-control-center-icon':
             this._applyControlCenterIcon();
@@ -569,6 +575,34 @@ export class PanelLayoutManager {
         this._origCalendarColXExpand = null;
     }
 
+    _applyNotificationBannerPosition() {
+        const messageTray = Main.messageTray;
+        if (!messageTray)
+            return;
+
+        if (this._originalBannerAlignment === null)
+            this._originalBannerAlignment = messageTray.bannerAlignment;
+
+        const position = this._settings.get_string('notification-banner-position');
+        let align = Clutter.ActorAlign.END;
+        if (position === 'left')
+            align = Clutter.ActorAlign.START;
+        else if (position === 'center')
+            align = Clutter.ActorAlign.CENTER;
+
+        messageTray.bannerAlignment = align;
+        this._bannerAlignmentModified = true;
+    }
+
+    _restoreNotificationBannerPosition() {
+        const messageTray = Main.messageTray;
+        if (this._bannerAlignmentModified && messageTray && this._originalBannerAlignment !== null) {
+            messageTray.bannerAlignment = this._originalBannerAlignment;
+            this._bannerAlignmentModified = false;
+        }
+        this._originalBannerAlignment = null;
+    }
+
     _removeControlCenterIcon() {
         if (!this._ccIcon)
             return;
@@ -650,6 +684,12 @@ export class PanelLayoutManager {
 
         try {
             this._restoreNotificationPosition();
+        } catch {
+            // Abaikan
+        }
+
+        try {
+            this._restoreNotificationBannerPosition();
         } catch {
             // Abaikan
         }

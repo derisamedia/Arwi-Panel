@@ -352,6 +352,14 @@ msgid ""
 "GNOME standard"
 msgstr ""
 
+#: prefs.js:415
+msgid "Notification Popup Scale"
+msgstr ""
+
+#: prefs.js:416
+msgid "Adjusts the size of incoming notification banners (default 75% compact)"
+msgstr ""
+
 #: prefs.js:417
 msgid "Floating / Islands Settings"
 msgstr ""
@@ -492,6 +500,14 @@ msgstr ""
 
 #: prefs.js:483
 msgid "Right of Calendar"
+msgstr ""
+
+#: prefs.js:486
+msgid "Notification Popup Position"
+msgstr ""
+
+#: prefs.js:487
+msgid "Choose where incoming notification banners appear on screen"
 msgstr ""
 
 #: prefs.js:487

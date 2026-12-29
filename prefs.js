@@ -411,6 +411,11 @@ export default class ArwiPanelPreferences extends ExtensionPreferences {
             _('Compact default is 75%; slide left (down to 60%) for smaller or 100% for GNOME standard'),
             60, 110, 1, '%');
 
+        addSliderRow(dateMenuGroup, settings, 'notification-banner-scale',
+            _('Notification Popup Scale'),
+            _('Adjusts the size of incoming notification banners (default 75% compact)'),
+            60, 110, 1, '%');
+
         page.add(dateMenuGroup);
 
         const floatGroup = createPreferencesGroup(
@@ -481,6 +486,13 @@ export default class ArwiPanelPreferences extends ExtensionPreferences {
                 {value: 'above', label: _('Above Calendar (Vertical)')},
                 {value: 'left', label: _('Left of Calendar (GNOME Default)')},
                 {value: 'right', label: _('Right of Calendar')},
+            ]);
+
+        addComboRow(rightGroup, settings, 'notification-banner-position', _('Notification Popup Position'),
+            _('Choose where incoming notification banners appear on screen'), [
+                {value: 'right', label: _('Right (macOS-style)')},
+                {value: 'center', label: _('Center (GNOME Default)')},
+                {value: 'left', label: _('Left')},
             ]);
 
         addSwitchRow(rightGroup, settings, 'clock-format-macos',

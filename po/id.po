@@ -370,6 +370,14 @@ msgstr ""
 "Default ringkas 75%; geser ke kiri (hingga 60%) untuk tampilan lebih kecil "
 "atau 100% untuk standar GNOME"
 
+#: prefs.js:415
+msgid "Notification Popup Scale"
+msgstr "Skala Popup Notifikasi"
+
+#: prefs.js:416
+msgid "Adjusts the size of incoming notification banners (default 75% compact)"
+msgstr "Mengatur ukuran banner notifikasi yang masuk (default ringkas 75%)"
+
 #: prefs.js:417
 msgid "Floating / Islands Settings"
 msgstr "Pengaturan Floating / Islands"
@@ -515,6 +523,14 @@ msgstr "Di Kiri Kalender (Bawaan GNOME)"
 #: prefs.js:483
 msgid "Right of Calendar"
 msgstr "Di Kanan Kalender"
+
+#: prefs.js:486
+msgid "Notification Popup Position"
+msgstr "Posisi Popup Notifikasi"
+
+#: prefs.js:487
+msgid "Choose where incoming notification banners appear on screen"
+msgstr "Atur posisi munculnya banner notifikasi yang masuk di layar"
 
 #: prefs.js:487
 msgid "macOS-Style Date & Time Format"

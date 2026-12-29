@@ -169,6 +169,12 @@
       <summary>Calendar and notification popover scale percentage</summary>
     </key>
 
+    <key name="notification-banner-scale" type="i">
+      <range min="60" max="110"/>
+      <default>75</default>
+      <summary>Incoming notification popup banner scale percentage</summary>
+    </key>
+
     <!-- ===================== LAYOUT PANEL ALA MACOS ===================== -->
     <key name="hide-activities-button" type="b">
       <default>true</default>
@@ -218,6 +224,11 @@
     <key name="notification-position" type="s">
       <default>'below'</default>
       <summary>Notification list position relative to calendar: below, above, left, right</summary>
+    </key>
+
+    <key name="notification-banner-position" type="s">
+      <default>'right'</default>
+      <summary>Incoming notification banner position on screen: right, center, left</summary>
     </key>
 
     <key name="enable-control-center-icon" type="b">

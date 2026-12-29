@@ -79,6 +79,8 @@ export default class ArwiPanelExtension extends Extension {
                 'popup-menu-padding',
                 'datemenu-scale',
                 'notification-position',
+                'notification-banner-position',
+                'notification-banner-scale',
                 'enable-battery-pill',
             ],
         });
@@ -107,6 +109,7 @@ export default class ArwiPanelExtension extends Extension {
                 'clock-show-seconds',
                 'clock-custom-format',
                 'notification-position',
+                'notification-banner-position',
                 'enable-control-center-icon',
             ],
         });
